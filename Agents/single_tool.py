@@ -12,7 +12,7 @@ from Tools.date import future_date
 
 # chat model
 llm = ChatGoogleGenerativeAI(
-    model="gemini-2.5-flash-lite",
+    model="gemini-2.5-flash",
     google_api_key=gemini_api_key,
     temperature=0
 )

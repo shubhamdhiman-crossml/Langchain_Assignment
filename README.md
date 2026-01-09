@@ -1,6 +1,6 @@
 # Langchain_Assignment
 
-🚀 LangChain Assignment – Custom Tools & Agent Orchestration
+🚀 LangChain Assignment – Custom Tools & Agent uniformity
 
 This project explores the design and implementation of custom tools and intelligent agents using LangChain.
 It demonstrates how agents can reason, select, and execute tools dynamically, covering single-tool, multi-tool, and API-driven agent workflows.

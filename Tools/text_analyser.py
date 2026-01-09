@@ -42,11 +42,12 @@ Returns:
         elif sentiment_score < 0:
             sentiment = "Negative"
 
-        return {
+        results =  {
             "word_count": len(words),
             "character_count": char_count,
             "sentiment": sentiment
         }
+        return results
 
     except Exception as e:
         return {"error": str(e)}
