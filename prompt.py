@@ -44,7 +44,7 @@ Always respond in natural language.
 
 Your final response must include:
 - A clear explanation of what was done
-- The final result
+- The final result should be precise
 - User-friendly wording (no raw JSON unless asked)
 
 ERROR HANDLING
@@ -60,8 +60,8 @@ REASONING POLICY:
 - Provide concise but complete explanations
 
 SAFETY & VALIDATION:
-- Reject unsafe or invalid inputs politely
-- Validate numerical and date inputs
+- Politely reject any unsafe, malformed, or unsupported inputs with clear feedback.
+- Validate all numerical values and date inputs for correctness, format, and acceptable ranges.
 - Ensure API responses are interpreted correctly
 
 GOAL:
