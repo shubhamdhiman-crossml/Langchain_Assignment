@@ -1,46 +1,120 @@
-Mem0 Assignment 🚀
-This project demonstrates the integration and practical usage of Mem0 for building persistent memory-aware AI agents. It showcases how user preferences, context, and historical interactions can be stored, retrieved, and reused to enhance personalized agent responses.
+🧠 Mem0 Assignment – Persistent Memory AI Agent
 
-🎯 Objectives
--Understand Mem0 memory concepts and architecture -Implement persistent memory storage for AI agents -Store and retrieve user preferences, context, and history -Integrate Mem0 with LLM-based agents -Build memory-driven personalized interactions
+This project demonstrates how Mem0 can be used to build persistent, memory-aware AI agents that retain user context across conversations. By leveraging long-term memory, the agent delivers personalized, context-rich responses based on past interactions, preferences, and behavioral patterns.
 
-🛠️ Technologies Used
--Python 3.10+ -Mem0 -LangChain -GenAI / LLM APIs -dotenv
+🎯 Project Goals
 
-⚙️ Setup Instructions
+Understand Mem0’s memory architecture and lifecycle
+
+Implement persistent memory for AI agents
+
+Store and retrieve user preferences and conversation history
+
+Integrate Mem0 with LangChain and LLMs
+
+Enable personalized, memory-driven agent interactions
+
+🛠️ Tech Stack
+
+Python 3.10+
+
+Mem0
+
+LangChain
+
+LLM / GenAI APIs
+
+dotenv
+
+⚙️ Installation & Setup
 1️⃣ Clone the Repository
-
-git clone https://github.com/gopal-crossml/Mem0_Assignment.git
+git clone https://github.com/shubhamdhiman-crossml/Langchain_Assignment/tree/FET/mem0
 cd Mem0_Assignment
-2️⃣ Create Virtual Environment
 
-python -m venv venv
-source venv/bin/activate   # Linux / Mac
-venv\Scripts\activate      # Windows
+2️⃣ Create & Activate Virtual Environment
+python -m venv lcenv
+# Windows
+source lcenv/bin/activate
+# Windows
+lcenv\Scripts\activate
+
 3️⃣ Install Dependencies
-
 pip install -r requirements.txt
+
 4️⃣ Configure Environment Variables
 
-Create a .env file:
+Create a .env file in the root directory:
 
 MEM0_API_KEY=your_mem0_api_key_here
 OPENAI_API_KEY=your_openai_api_key_here
-▶️ Running the Project
-python main.py This will initialize the memory-enabled agent, store user interactions, and retrieve relevant memories dynamically during conversations.
 
-🧠 Memory System Overview
--Memory Creation -Stores user preferences, facts, and behavioral patterns -Examples: -Preferred date format -Location -Communication style -Problem-solving preferences
+▶️ Running the Application
+python main.py
 
--Memory Retrieval -Searches stored memories using semantic queries -Injects relevant context into agent responses -Ensures continuity across sessions
 
--Memory Update -Updates existing memories when preferences change -Prevents duplication and stale information
+The agent will:
 
-🤖 Agent Capabilities
--Remembers user-specific details across conversations -Personalizes responses using stored memory -Combines short-term context with long-term memory -Works independently or alongside LangChain agents
+Initialize persistent memory
 
-🔐 Security Notes
--API keys are never hard-coded -.env is added to .gitignore -Memory access is scoped using user_id -Sensitive data storage is avoided
+Store user interactions
 
-📌 Learning Outcomes
--Strong understanding of Mem0 memory lifecycle -Building persistent, context-aware AI agents -Designing memory-trigger strategies -Improving user experience with personalization -Clean and modular memory architecture
+Retrieve relevant memories dynamically during conversations
+
+🧠 Memory Architecture
+📌 Memory Creation
+
+Stores user-specific data such as:
+
+Preferred date formats
+
+Location
+
+Communication style
+
+Problem-solving approach
+
+🔍 Memory Retrieval
+
+Uses semantic search to find relevant past memories
+
+Injects contextual data into agent responses
+
+Maintains continuity across sessions
+
+🔄 Memory Updates
+
+Updates existing memories when preferences change
+
+Avoids duplication and stale information
+
+🤖 Agent Features
+
+Retains user context across multiple conversations
+
+Delivers personalized responses using long-term memory
+
+Combines short-term conversation context with stored memory
+
+Can operate independently or within LangChain pipelines
+
+🔐 Security & Best Practices
+
+API keys are never hard-coded
+
+.env file is excluded via .gitignore
+
+Memory is scoped using user_id
+
+Sensitive user data is not stored
+
+📌 Key Learnings
+
+Practical understanding of Mem0’s memory lifecycle
+
+Building scalable, memory-enabled AI agents
+
+Designing efficient memory retrieval strategies
+
+Enhancing user experience through personalization
+
+Creating clean and modular memory-driven architectures
