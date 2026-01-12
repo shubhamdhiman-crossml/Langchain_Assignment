@@ -1,2 +1,4 @@
-python-genai==1.56.0
-python-dotenv==1.2.1
+langchain==0.2.0
+langchain-google-genai==1.0.2
+python-dotenv==1.0.1
+mem0ai==1.0.1
